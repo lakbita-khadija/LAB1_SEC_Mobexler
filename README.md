@@ -64,7 +64,9 @@ Après l'import : **Edit Virtual Machine Settings → Network Adapter**
 | Username | `mobexler` |
 | Password | `mobexler` |
 
-> ![Uploading image.png…]()
+> <img width="961" height="966" alt="Capture d&#39;écran 2026-04-23 205017" src="https://github.com/user-attachments/assets/3f07922e-f478-43b5-9c35-6b84822f8902" />
+
+
 
 
 
