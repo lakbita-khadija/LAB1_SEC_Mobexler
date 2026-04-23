@@ -12,7 +12,7 @@
 - [Étape 4 — Vérifier le réseau](#étape-4--vérifier-le-réseau)
 - [Étape 5 — Snapshot CLEAN](#étape-5--snapshot-clean)
 - [Étape 6 — Connecter la cible Android](#étape-6--connecter-la-cible-android)
-- [Récapitulatif final](#récapitulatif-final
+- [Récapitulatif final](#récapitulatif-final)
 
 ---
 
